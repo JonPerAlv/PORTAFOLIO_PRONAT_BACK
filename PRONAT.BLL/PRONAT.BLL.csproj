@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PRONAT.DAL\PRONAT.DAL.csproj" />
+    <ProjectReference Include="..\PRONAT.DTO\PRONAT.DTO.csproj" />
+    <ProjectReference Include="..\PRONAT.Model\PRONAT.Model.csproj" />
+    <ProjectReference Include="..\PRONAT.Utility\PRONAT.Utility.csproj" />
+  </ItemGroup>
+
+</Project>
